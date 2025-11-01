@@ -1,0 +1,45 @@
+lib/
+│
+├── main.dart                     // Entry point, theme & routing setup
+│
+├── core/
+│   ├── theme/
+│   │   ├── app_colors.dart        // All color constants (light/dark mode)
+│   │   ├── app_text_styles.dart   // Font styles using GoogleFonts(ChakraPetch)
+│   │   └── app_theme.dart         // ThemeData light/dark setup
+│   │
+│   ├── utils/
+│   │   ├── constants.dart         // App-wide constants like margins, padding
+│   │   └── helpers.dart           // Utility methods (formatDate, etc.)
+│   │
+│   └── widgets/
+│       ├── custom_button.dart     // Reusable buttons
+│       ├── info_card.dart         // Common info card widget
+│       ├── status_badge.dart      // GPS/WiFi/Node badges
+│       └── bottom_nav_bar.dart    // Bottom navigation widget
+│
+├── models/
+│   ├── vehicle_status.dart        // Model for vehicle data (speed, direction)
+│   ├── alert.dart                 // Model for alerts
+│   └── node_status.dart           // Model for connected nodes
+│
+├── screens/
+│   ├── dashboard/
+│   │   └── dashboard.dart         // Screen 1: main dashboard
+│   │
+│   ├── alerts/
+│   │   └── alerts.dart            // Screen 2: alerts list and details
+│   │
+│   ├── analytics/
+│   │   └── analytics.dart         // Screen 3: data graphs / reports
+│   │
+│   ├── settings/
+│   │   └── settings.dart          // Screen 4: user and theme settings
+│   │
+│   └── splash/
+│       └── splash_screen.dart     // Optional first screen (loading animation)
+│
+└── services/
+    ├── data_service.dart          // Local JSON / API integration
+    ├── location_service.dart      // GPS updates
+    └── network_service.dart       // Connectivity status

@@ -13,9 +13,9 @@ A sophisticated Flutter-based tactical navigation and vehicle monitoring dashboa
 
 ## 🌐 Live Demo
 
-Visit the live web application: [AegisNav Dashboard](https://yourusername.github.io/PixelVerse-Hackathon/)
+Visit the live web application: [AegisNav Dashboard](https://techuhat.github.io/AegisNav/)
 
-*(Replace `yourusername` with your GitHub username)*
+*Website will be live in 2-3 minutes after enabling GitHub Pages*
 
 ## 📱 Platforms
 
@@ -71,8 +71,8 @@ lib/
 
 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/PixelVerse-Hackathon.git
-cd PixelVerse-Hackathon
+git clone https://github.com/techuhat/AegisNav.git
+cd AegisNav
 ```
 
 2. Install dependencies
@@ -103,7 +103,7 @@ flutter build apk --release
 
 **Web:**
 ```bash
-flutter build web --release --base-href "/PixelVerse-Hackathon/"
+flutter build web --release --base-href "/AegisNav/"
 ```
 
 **Windows:**
@@ -115,11 +115,11 @@ flutter build windows --release
 
 This project is configured for automatic deployment to GitHub Pages:
 
-1. Push your code to GitHub
+1. Push your code to GitHub ✅ (Done!)
 2. Go to repository Settings → Pages
 3. Under "Build and deployment", select "GitHub Actions" as the source
 4. Push to main branch - automatic deployment will trigger
-5. Your site will be live at `https://yourusername.github.io/PixelVerse-Hackathon/`
+5. Your site will be live at `https://techuhat.github.io/AegisNav/`
 
 The GitHub Actions workflow will automatically build and deploy your app on every push to the main branch.
 
